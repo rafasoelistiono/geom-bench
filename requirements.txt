@@ -1,0 +1,6 @@
+mujoco>=3.3,<4
+numpy>=2,<3
+ompl==2.0.1
+toppra==0.6.11
+python-dotenv>=1,<2
+requests>=2,<3

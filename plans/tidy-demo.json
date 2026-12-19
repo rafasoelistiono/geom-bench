@@ -1,0 +1,8 @@
+[
+  {
+    "action": "pick-and-place",
+    "object": "glass_orange",
+    "region": "B",
+    "arm": "left"
+  }
+]

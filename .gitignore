@@ -1,0 +1,10 @@
+.env
+.venv/
+.venv-linux/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+models/aloha/generated_*.xml
+MUJOCO_LOG.TXT
+results/
+logs/

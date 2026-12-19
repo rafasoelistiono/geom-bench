@@ -1,0 +1,11 @@
+[
+  {"action": "pick-and-place", "object": "glass_yellow", "region": "staging", "arm": "right"},
+  {"action": "pick-and-place", "object": "glass_yellow", "region": "A", "arm": "left"},
+  {"action": "pick-and-place", "object": "glass_green", "region": "staging", "arm": "right"},
+  {"action": "pick-and-place", "object": "glass_green", "region": "E", "arm": "left"},
+  {"action": "pick-and-place", "object": "glass_purple", "region": "staging", "arm": "right"},
+  {"action": "pick-and-place", "object": "glass_purple", "region": "C", "arm": "left"},
+  {"action": "pick-and-place", "object": "glass_blue", "region": "F", "arm": "left"},
+  {"action": "pick-and-place", "object": "glass_orange", "region": "B", "arm": "left"},
+  {"action": "pick-and-place", "object": "glass_red", "region": "D", "arm": "left"}
+]
